@@ -1,0 +1,14 @@
+# Build and compiled files
+build/
+.cmake/
+*.exe
+*.obj
+
+# Downloaded AI Models (Too large for GitHub)
+data/model/*.gguf
+
+# Databases
+data/db/
+
+# VS Code settings
+.vscode/
