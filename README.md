@@ -49,6 +49,6 @@ Query Phase: User input is embedded into a query vector.
 
 * Retrieval Phase: The system calculates the Cosine Similarity between the query vector and all SQLite database records to find the highest-scoring semantic match.
 
-*Generation Phase: The top retrieved text chunk is formatted into ChatML alongside the user query and passed to TinyLlama to stream the final autoregressive response.
+* Generation Phase: The top retrieved text chunk is formatted into ChatML alongside the user query and passed to TinyLlama to stream the final autoregressive response.
 
 **Developed by Keshav Kumar**
